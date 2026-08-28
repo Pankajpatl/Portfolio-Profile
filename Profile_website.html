@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portpolio profile</title>
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+      }
+      nav {
+        display: flex;
+        justify-content: space-around;
+        background-image: linear-gradient(
+          to right,
+          rgb(25, 25, 129),
+          rgb(22, 105, 91)
+        );
+        color: beige;
+      }
+      .logo {
+        font-style: italic;
+        margin: 20px 0px;
+        font-size: 30px;
+        font-weight: bold;
+      }
+      nav ul {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+      }
+      nav ul li {
+        list-style-type: none;
+        font-size: 20px;
+      }
+      nav ul li a {
+        color: brown;
+      }
+      .main {
+        background-image: linear-gradient(
+          to right,
+          rgb(238, 107, 207),
+          rgb(20, 161, 22)
+        );
+        height: 80vh;
+        display: flex;
+        justify-content: center;
+        gap: 130px;
+        align-items: center;
+      }
+
+      .main_right img {
+        height: 230px;
+        width: 200px;
+
+        margin: 10px 20px;
+        border-radius: 15px;
+      }
+      .main_left {
+        display: flex;
+        gap: 10px;
+        flex-direction: column;
+      }
+      .main_left .one {
+        font-size: 80px;
+        color: rgb(15, 35, 161);
+        font-weight: bolder;
+      }
+      .main_left .two {
+        font-size: 50px;
+        color: rgb(4, 40, 82);
+      }
+      .bolder {
+        font-weight: bold;
+      }
+      .Projects{
+        display: flex;
+        flex-direction: column;
+      }
+
+      .project {
+        display: flex;
+        background-image: linear-gradient(
+          to right,
+          rgb(118, 118, 243),
+          rgb(17, 200, 142)
+        );
+        justify-content: center;
+        align-items: center;
+        padding: 10px 40px;
+      }
+      .Projects img {
+        width: 400px;
+        border-radius: 50px;
+
+        margin: 20px;
+        padding: 10px;
+      }
+      .project_info {
+        
+        padding: 12px 5px;
+        margin: 10px 25px;
+        font-size: 20px;
+        color: beige;
+      }
+      .project_info .one {
+        font-size: 50px;
+        font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+      }
+
+      .project_2 {
+        flex-direction: row-reverse;
+      }
+      .btn {
+        background-color: rgb(242, 86, 86);
+        border-radius: 5px;
+        border: 2px solid rgb(232, 250, 44);
+        padding: 5px 5px;
+        margin: 10px 5px;
+        cursor: pointer;
+        font-size: 20px;
+        font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+        font-weight: bold;
+        transition: all 0.5s;
+      }
+      .btn:hover {
+        background-color: rgb(240, 31, 206);
+      }
+      footer {
+        background-color: rgb(12, 12, 77);
+        padding: 15px 10px;
+        color: aliceblue;
+        font-size: 20px;
+        text-align: center;
+      }
+      @media screen and (max-width: 1050px) {
+        nav {
+          flex-direction: column;
+          align-items: center;
+        }
+        .main {
+          flex-direction: column-reverse;
+          align-items: center;
+          
+          gap: 0px;
+          
+        }
+        .main_left .one{
+          text-align: center;
+          font-size: 60px;
+        }
+        .main_left .two{
+          text-align: center;
+          font-size: 40px;
+        }
+        /* .project{
+          padding-right: 78px;
+        } */
+       
+        
+      }
+      @media screen and (max-width: 900px ){
+        .main .main_right  img{
+          width: 200px;
+          height: 230px;
+        }
+         .main_left .one{
+          text-align: center;
+          font-size: 50px;
+        }
+        .main_left .two{
+          text-align: center;
+          font-size: 30px;
+        }
+        .project{
+          flex-direction: column;
+          padding: 0px 10px;
+        }
+        .project img{
+          width: 400px;
+        }
+        
+      }
+      @media screen and (max-width: 450px) {
+        .main .main_right  img{
+          width: 200px;
+          height: 230px;
+        }
+         .main_left .one{
+          text-align: center;
+          font-size: 40px;
+        }
+        .main_left .two{
+          text-align: center;
+          font-size: 25px;
+        }
+        .project img{
+          width: 200px;
+        } 
+      } 
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="logo">Pankaj Portfolio</div>
+      <ul>
+        <li><a href="#"></a>Home</li>
+        <li><a href="#"></a>About</li>
+        <li><a href="#"></a>Service</li>
+        <li><a href="#"></a>Contact</li>
+      </ul>
+    </nav>
+    <main>
+      <section class="main">
+        <div class="main_left">
+          <div class="one">Welcome to my World</div>
+          <div class="two">
+            I am a <span class="bolder">&lt;Developer &gt;</span>
+          </div>
+        </div>
+        <div class="main_right">
+          <img src="Pasport size photo.jpg" alt="Pankaj the developer" />
+        </div>
+      </section>
+    </main>
+    <section class="Projects">
+      <div class="project">
+        <img src="self driving cars.jpg" alt="project image" />
+
+        <div class="project_info">
+          <div class="one">Self Driving Car</div>
+          <p>
+            A self-driving car, also known as an autonomous vehicle, is a modern
+            technology-driven car that can operate without human intervention by
+            using advanced sensors, software, and artificial intelligence. These
+            cars are designed to detect their surroundings, make decisions, and
+            navigate roads safely without the need for a driver. Self-driving
+            cars use a combination of technologies such as cameras, radar, GPS,
+            and a system called LiDAR, which helps the vehicle create a 3D map
+            of its environment. With the help of Artificial Intelligence and
+            machine learning, the car can recognize traffic signals,
+            pedestrians, road signs.the need for a driver. Self-driving cars use
+            a combination of technologies such as cameras, radar, GPS, and a
+            system called.
+          </p>
+          <div class="Buttons">
+            <button class="btn">Learn more</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="project project_2">
+        <img src="ai interiour design.jpg" alt="project image" />
+
+        <div class="project_info">
+          <div class="one">Interier Design</div>
+          <p>
+            Home interior design is the art and science of enhancing the inside
+            of a house to create a more comfortable, functional, and visually
+            appealing environment. It involves careful planning of space,
+            furniture, colors, lighting, and décor elements to match the
+            lifestyle and preferences of the people living there. Interior
+            design is closely connected with fields like Architecture and
+            Interior Design, combining creativity with practical knowledge to
+            transform empty spaces into beautiful homes. One of the key aspects
+            of home interior design is space planning. Proper arrangement of
+            furniture ensures that every part of the home is used efficiently
+            without feeling crowded. Designers focus on balancing functionality
+            and aesthetics by choosing the right furniture size, layout, and
+            storage solutions. For example.
+          </p>
+          <div class="Buttons">
+            <button class="btn">Learn more</button>
+          </div>
+        </div>
+      </div>
+      <div class="project">
+        <img src="ai chatbot.jpg" alt="project image" />
+
+        <div class="project_info">
+          <div class="one">Ai Chatbot for HouseHold</div>
+          <p>
+            AI chatbots are computer programs designed to simulate human
+            conversation using technologies from Artificial Intelligence and
+            Natural Language Processing. These systems can understand user
+            inputs, process language, and generate meaningful responses in real
+            time. Early chatbots followed simple rule-based patterns, but modern
+            chatbots use advanced machine learning models that allow them to
+            learn from data and improve over time. Today, chatbots are widely
+            used in messaging apps, websites, and virtual assistants to provide
+            quick and efficient communication. One of the most important
+            advantages of AI chatbots is their ability to provide 24/7 customer
+            support without human intervention.
+          </p>
+          <div class="Buttons">
+            <button class="btn">Learn more</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer>Copyright &copy; 2029 | All rights reserved</footer>
+  </body>
+</html>
